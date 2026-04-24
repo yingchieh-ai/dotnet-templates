@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/template",
+  "author": "Me",
+  "classifications": [
+    "Web",
+    "Web API",
+    "API",
+    "Service",
+    "PostgreSQL"
+  ],
+  "identity": "YingChieh.Templates.MinApiPg",
+  "name": "YingChieh.Templates.MinApiPg",
+  "shortName": "minapipg",
+  "sourceName": "minapipg",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
