@@ -2,9 +2,11 @@
   "$schema": "https://json.schemastore.org/template",
   "author": "Me",
   "classifications": [
-    "Common",
-    "Minimal API",
-    "Web"
+    "Web",
+    "Web API",
+    "API",
+    "Service",
+    "PostgreSQL"
   ],
   "identity": "YingChieh.Template.MinApiPg",
   "name": "YingChieh.Template.MinApiPg",
