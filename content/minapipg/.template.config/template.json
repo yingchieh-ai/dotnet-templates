@@ -8,8 +8,8 @@
     "Service",
     "PostgreSQL"
   ],
-  "identity": "YingChieh.Template.MinApiPg",
-  "name": "YingChieh.Template.MinApiPg",
+  "identity": "YingChieh.Templates.MinApiPg",
+  "name": "YingChieh.Templates.MinApiPg",
   "shortName": "minapipg",
   "sourceName": "minapipg",
   "tags": {
